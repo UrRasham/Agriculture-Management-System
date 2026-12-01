@@ -1,0 +1,401 @@
+/* =========================================================
+   FARM MODULE
+   Agricultural Management System
+   Consistent with Dashboard UI
+   ========================================================= */
+
+
+/* =========================================================
+   1. FARM LIST
+   ========================================================= */
+
+.farm-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =========================================================
+   2. FARM CARD
+   ========================================================= */
+
+.farm-card {
+    background: #ffffff;
+    border: 1px solid #e6ebe7;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+    min-width: 0;
+}
+
+.farm-card:hover {
+    transform: translateY(-3px);
+    border-color: #cfe3d5;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+}
+
+
+/* =========================================================
+   3. FARM CARD HEADER
+   ========================================================= */
+
+.farm-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.farm-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #eaf6ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.farm-card-header > div:last-child {
+    min-width: 0;
+}
+
+.farm-card-header h5 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #26332a;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.farm-card-header span {
+    display: block;
+    color: #777;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   4. FARM DETAILS
+   ========================================================= */
+
+.farm-details {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-bottom: 18px;
+}
+
+.farm-details div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.farm-details small {
+    color: #8a938d;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.farm-details strong {
+    color: #303a33;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+/* =========================================================
+   5. FARM DESCRIPTION
+   ========================================================= */
+
+.farm-description {
+    margin: 16px 0 0;
+    padding: 12px 14px;
+    background: #f7f9f7;
+    border-radius: 9px;
+    color: #68716b;
+    font-size: 13px;
+    line-height: 1.6;
+    border-left: 3px solid #5c9f70;
+}
+
+
+/* =========================================================
+   6. FARM ACTIONS
+   ========================================================= */
+
+.farm-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #eeeeee;
+}
+
+.farm-actions .btn {
+    flex: 1;
+    min-height: 36px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   7. EMPTY STATE
+   ========================================================= */
+
+.empty-state {
+    background: #ffffff;
+    border: 1px solid #e6ebe7;
+    border-radius: 14px;
+    padding: 50px 25px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.empty-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    background: #eaf6ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+}
+
+.empty-state h4 {
+    margin: 0 0 8px;
+    color: #303a33;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.empty-state p {
+    margin: 0 0 20px;
+    color: #7a827c;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   8. FORM CARD
+   ========================================================= */
+
+.form-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e6ebe7;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   9. FARM DETAILS PAGE
+   ========================================================= */
+
+.details-card {
+    background: #ffffff;
+    border: 1px solid #e6ebe7;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.details-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    background: #eaf6ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.details-card h3 {
+    margin: 0 0 20px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #26332a;
+}
+
+
+/* =========================================================
+   10. FARM DETAIL GRID
+   ========================================================= */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    background: #f7f9f7;
+    border: 1px solid #edf0ed;
+    border-radius: 10px;
+}
+
+.detail-item small {
+    color: #89918b;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.detail-item strong {
+    color: #303a33;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   11. DESCRIPTION SECTION
+   ========================================================= */
+
+.description-section {
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+}
+
+.description-section h5 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #303a33;
+}
+
+.description-section p {
+    margin: 0;
+    color: #68716b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   12. RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1200px) {
+    .farm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .farm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .farm-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .farm-card {
+        padding: 18px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .details-card {
+        padding: 20px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .farm-card {
+        padding: 16px;
+    }
+
+    .farm-card-header {
+        align-items: flex-start;
+    }
+
+    .farm-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 21px;
+    }
+
+    .farm-card-header h5 {
+        font-size: 16px;
+    }
+
+    .farm-actions {
+        flex-direction: column;
+    }
+
+    .farm-actions .btn {
+        width: 100%;
+    }
+
+    .form-card {
+        padding: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    .details-card {
+        padding: 16px;
+    }
+}

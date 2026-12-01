@@ -1,0 +1,523 @@
+/* =========================================================
+   REPORTS PAGE
+========================================================= */
+
+.reports-page {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.reports-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.reports-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.reports-header p {
+    margin: 7px 0 0;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+.reports-refresh-btn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.reports-refresh-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.reports-section {
+    margin-bottom: 30px;
+}
+
+.reports-section-title {
+    margin-bottom: 16px;
+}
+
+.reports-section-title h2 {
+    margin: 0;
+    font-size: 21px;
+    color: #1f2937;
+}
+
+.reports-section-title p {
+    margin: 5px 0 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* =========================================================
+   FARM OVERVIEW CARDS
+========================================================= */
+
+.reports-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.report-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: 0.2s ease;
+}
+
+.report-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
+}
+
+.report-card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: #f0fdf4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.report-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.report-card-content span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.report-card-content strong {
+    font-size: 25px;
+    color: #111827;
+}
+
+/* =========================================================
+   FINANCIAL CARDS
+========================================================= */
+
+.reports-financial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.financial-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: 0.2s ease;
+}
+
+.financial-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
+}
+
+.financial-card-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.financial-icon {
+    font-size: 24px;
+}
+
+.financial-label {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.financial-card strong {
+    display: block;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.financial-income {
+    color: #16a34a;
+}
+
+.financial-expense {
+    color: #dc2626;
+}
+
+.financial-profit {
+    color: #2563eb;
+}
+
+.financial-loss {
+    color: #dc2626;
+}
+
+/* =========================================================
+   INVENTORY STATUS
+========================================================= */
+
+.inventory-report-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.inventory-report-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: #fff7ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.inventory-report-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.inventory-report-content span {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.inventory-report-content strong {
+    font-size: 28px;
+    color: #111827;
+}
+
+.inventory-report-content p {
+    margin: 3px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* =========================================================
+   LOADING & ERROR
+========================================================= */
+
+.reports-loading,
+.reports-error {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    color: #6b7280;
+}
+
+.reports-error {
+    color: #dc2626;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+    .reports-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reports-financial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .reports-page {
+        padding: 16px;
+    }
+
+    .reports-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reports-card-grid,
+    .reports-financial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reports-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* =========================================================
+   REPORT CHARTS
+========================================================= */
+
+.reports-charts-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.report-chart-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.chart-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.chart-card-header h2 {
+    margin: 0;
+    color: #1f2937;
+    font-size: 19px;
+}
+
+.chart-card-header p {
+    margin: 5px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.chart-header-icon {
+    font-size: 24px;
+}
+
+.chart-container {
+    width: 100%;
+    height: 300px;
+    margin-top: 10px;
+}
+
+.inventory-chart-wrapper {
+    position: relative;
+    width: 100%;
+    height: 280px;
+}
+
+.inventory-chart-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+}
+
+.inventory-chart-center strong {
+    font-size: 25px;
+    color: #111827;
+}
+
+.inventory-chart-center span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* =========================================================
+   PROFIT SUMMARY
+========================================================= */
+
+.profit-summary-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.profit-summary-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    min-height: 230px;
+}
+
+.profit-summary-value {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profit-summary-value span {
+    display: block;
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.profit-summary-value strong {
+    display: block;
+    font-size: 34px;
+}
+
+.profit-summary-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.profit-summary-details > div {
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+}
+
+.profit-summary-details span {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.profit-summary-details strong {
+    color: #111827;
+    font-size: 16px;
+}
+
+/* =========================================================
+   IMPROVED LOADING
+========================================================= */
+
+.reports-loading {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.reports-spinner {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+/* =========================================================
+   IMPROVED ERROR
+========================================================= */
+
+.reports-error {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.reports-error-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.reports-error h3 {
+    margin: 5px 0;
+    color: #b91c1c;
+}
+
+.reports-error p {
+    margin: 5px 0 15px;
+}
+
+.reports-retry-btn {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 10px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.reports-retry-btn:hover {
+    background: #1d4ed8;
+}
+
+/* =========================================================
+   CHART RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .reports-charts-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .reports-charts-section {
+        gap: 15px;
+    }
+
+    .report-chart-card {
+        padding: 16px;
+    }
+
+    .chart-container {
+        height: 260px;
+    }
+
+    .inventory-chart-wrapper {
+        height: 250px;
+    }
+
+    .profit-summary-value strong {
+        font-size: 28px;
+    }
+
+}

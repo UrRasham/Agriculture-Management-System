@@ -1,0 +1,411 @@
+/* =========================================================
+   GLOBAL STYLES
+   Agricultural Management System
+   ========================================================= */
+
+
+/* =========================================================
+   1. BASE
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f5;
+    color: #333;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   2. APPLICATION LAYOUT
+   ========================================================= */
+
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    background-color: #f5f7f5;
+}
+
+.main-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.page-content {
+    padding: 25px;
+}
+
+
+/* =========================================================
+   3. SIDEBAR
+   ========================================================= */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+
+    background-color: #ffffff;
+    border-right: 1px solid #e5e7eb;
+
+    display: flex;
+    flex-direction: column;
+
+    position: sticky;
+    top: 0;
+
+    height: 100vh;
+}
+
+
+/* Sidebar Brand */
+
+.sidebar-brand {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    padding: 0 25px;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #198754;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.brand-icon {
+    font-size: 28px;
+}
+
+
+/* Sidebar Menu */
+
+.sidebar-menu {
+    padding: 20px 15px;
+    flex: 1;
+}
+
+
+/* Sidebar Links */
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 15px;
+    margin-bottom: 5px;
+
+    text-decoration: none;
+
+    color: #555;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background-color: #f0f7f2;
+    color: #198754;
+}
+
+.sidebar-link.active {
+    background-color: #198754;
+    color: #ffffff;
+}
+
+.sidebar-icon {
+    width: 24px;
+    text-align: center;
+}
+
+
+/* Sidebar Bottom */
+
+.sidebar-bottom {
+    padding: 15px;
+    border-top: 1px solid #eeeeee;
+}
+
+
+/* Logout */
+
+.logout-button {
+    width: 100%;
+
+    border: none;
+    background: transparent;
+
+    text-align: left;
+
+    padding: 12px 15px;
+
+    border-radius: 8px;
+
+    color: #dc3545;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+    background-color: #fff1f1;
+}
+
+
+/* =========================================================
+   4. TOP NAVBAR
+   ========================================================= */
+
+.top-navbar {
+    height: 70px;
+
+    background-color: #ffffff;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+
+/* Navbar Left */
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-left h5 {
+    margin: 0;
+    color: #333;
+}
+
+
+/* Navbar Right */
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* Notification */
+
+.notification-button {
+    border: none;
+    background: transparent;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+
+/* User Info */
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Avatar */
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+
+    background-color: #198754;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+}
+
+
+/* User Details */
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-details small {
+    color: #888;
+}
+
+
+/* Mobile Menu */
+
+.mobile-menu-button {
+    display: none;
+
+    border: none;
+    background: transparent;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   5. COMMON PAGE HEADER
+   ========================================================= */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.page-header h1,
+.page-header h2 {
+    margin-top: 0;
+    margin-bottom: 5px;
+
+    font-weight: 700;
+}
+
+.page-header p {
+    margin: 0;
+    color: #777;
+}
+
+
+/* =========================================================
+   6. COMMON EMPTY STATE
+   ========================================================= */
+
+.empty-state {
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    padding: 60px 20px;
+
+    text-align: center;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.empty-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.empty-state h2,
+.empty-state h3,
+.empty-state h4 {
+    font-weight: 700;
+}
+
+.empty-state p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   7. COMMON FORM HELPERS
+   ========================================================= */
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-text {
+    color: #888;
+}
+
+
+/* =========================================================
+   8. COMMON BUTTON HELPERS
+   ========================================================= */
+
+.btn {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   9. RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .mobile-menu-button {
+        display: block;
+    }
+
+    .page-content {
+        padding: 15px;
+    }
+
+    .user-details {
+        display: none;
+    }
+
+    .top-navbar {
+        padding: 0 15px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar-left h5 {
+        font-size: 14px;
+    }
+
+    .page-content {
+        padding: 12px;
+    }
+}
